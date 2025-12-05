@@ -1,0 +1,10 @@
+br\com\sistemapi\model\Cliente.class
+br\com\sistemapi\model\Produto.class
+br\com\sistemapi\dao\ProdutoDAO.class
+br\com\sistemapi\tests\ProdutoServiceTest.class
+br\com\sistemapi\dao\ClienteDAO.class
+br\com\sistemapi\controller\MainController.class
+br\com\sistemapi\dao\ICrudDAO.class
+br\com\sistemapi\main\Main.class
+br\com\sistemapi\service\ClienteService.class
+br\com\sistemapi\service\ProdutoService.class
